@@ -17,6 +17,7 @@ public sealed class WeaponDodgeGuardMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         Purpose = context.RngPurpose;
         var constants = CombatConstants.FromDatabase(context.Data);   // the combat system's own (CombatDatabase.Constants)

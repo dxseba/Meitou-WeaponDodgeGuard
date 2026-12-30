@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "weaponDodge=suppressed priority=defence"
+msgstr "Оружие Dodge = подавленный приоритет = защита"
+
+msgid "weaponDodge=enabled priority=dodge"
+msgstr "Оружие Dodge=Enabled Priority=Dodge"
+
+msgid "Log limit reached; further lines are not written."
+msgstr "Достигнут предел логарифма; дальнейшие строки не пишутся."
+
+msgid "Enable weapon dodge"
+msgstr "Уклоняться от ударов оружием"
+
+msgid "Armed fighters may dodge before they guard (Mode=1)."
+msgstr "Вооружённые бойцы могут уклоняться перед охраной (режим = 1)."
+
+msgid "Chance scale"
+msgstr "Шкала шансов"
+
+msgid "Times the vanilla dodge chance (ChanceScale)."
+msgstr "Шанс увернуться от ванили (ChanceScale)."
+
+msgid "Minimum chance"
+msgstr "Минимальный шанс"
+
+msgid "The scaled dodge chance is at least this, in per cent (MinimumChance)."
+msgstr "Шанс увернуться от реальности, по крайней мере, в процентах (минимальный шанс)."
+
+msgid "Maximum chance"
+msgstr "Максимальный шанс"
+
+msgid "The scaled dodge chance is at most this, in per cent (MaximumChance)."
+msgstr "Шанс уклонения от масштаба в лучшем случае составляет процент (максимальный шанс)."
+
+msgid "Adaptive priority"
+msgstr "Адаптивный приоритет"
+
+msgid "On: a fighter dodges first only while its effective dodge is at least its effective melee defence."
+msgstr "Истребитель уворачивается первым, в то время как его эффективный уклон - это, по крайней мере, его эффективная защита ближнего боя."
+
+msgid "Allow in defensive mode"
+msgstr "Разрешить в оборонительном режиме"
+
+msgid "Off: a fighter in defensive (Block) mode only guards."
+msgstr "Выключен: боец в оборонительном (блоковом) режиме только охранник."
+
+msgid "Require standing"
+msgstr "Требуется стоять"
+
+msgid "On: only a fighter standing normally (not staying low or crawling) dodges."
+msgstr "На: только боец, стоящий нормально (не оставаясь низким или ползающий) уклоняется."
+
+msgid "Dodge cooldown (ms)"
+msgstr "Dodge cooldown (мс)"
+
+msgid "Game milliseconds after a weapon dodge before the next may come (0: none)."
+msgstr "Игровые миллисекунды после уворачивания оружия до того, как может наступить следующее (0:нет)."
+
+msgid "Animation mode"
+msgstr "Анимационный режим"
+
+msgid "VanillaOnly: the dodge back; Compatible: any standing dodge technique; CustomAllowList: only the allowed ones."
+msgstr "VanillaOnly: уклонение назад; Совместимо: любая стоячая техника уклонения; CustomAllowList: только разрешенные."
+
+msgid "Allowed animations"
+msgstr "Разрешенные анимации"
+
+msgid "Comma-separated dodge technique names (AllowedAnimations); CustomAllowList uses only these."
+msgstr "Названия техники уклонения с раздельной запятой (AllowedAnimations); CustomAllowList использует только эти."
+
+msgid "Blocked animations"
+msgstr "Заблокированная анимация"
+
+msgid "Comma-separated dodge technique names never used (BlockedAnimations)."
+msgstr "Названия техники уклонения, разделенные запятой, никогда не использовались (BlockedAnimations)."
+
+msgid "Verbose log"
+msgstr "Вербальный бревно"
+
+msgid "Logging"
+msgstr "Журнал"
+
+msgid "The settings at start, and every pick of the game that is no standing block."
+msgstr "Настройки в начале и каждый выбор игры, который не является стоячим блоком."
+
+msgid "Log selections"
+msgstr "Выбор логотипа"
+
+msgid "Each weapon dodge decision: who, why, the chance and the roll."
+msgstr "Каждое оружие уворачивается от решения: кто, почему, шанс и крен."
+
+msgid "Log priority decisions"
+msgstr "Логировать приоритетные решения"
+
+msgid "Adaptive priority's comparison of dodge and melee defence."
+msgstr "Адаптивный приоритет сравнивает защиту от уклонения и ближнего боя."
+
+msgid "Log discovered techniques"
+msgstr "Обнаруженные методы"
+
+msgid "The standing dodge techniques found, once a game."
+msgstr "Техники стоячего уклонения нашли, когда-то игру."
+
+msgid "Log selected animation"
+msgstr "Лог выбранной анимации"
+
+msgid "The dodge technique of each weapon dodge."
+msgstr "Техника уворачивания каждого оружия."
+
+msgid "Most log lines"
+msgstr "Большинство логарифмов"
